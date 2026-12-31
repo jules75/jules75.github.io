@@ -22,8 +22,17 @@ const fiftyKmRadius = L.circle(cityCenter, {
   fillColor: "#d26a6a",
   fillOpacity: 0.12
 }).addTo(radiusLayer);
+const fortyFiveKmRadius = L.circle(cityCenter, {
+  radius: 45000,
+  color: "#56b46a",
+  weight: 2,
+  opacity: 0.9,
+  fillColor: "#56b46a",
+  fillOpacity: 0.12
+}).addTo(radiusLayer);
 
 fiftyKmRadius.bindPopup("50 km radius around Melbourne CBD");
+fortyFiveKmRadius.bindPopup("45 km radius around Melbourne CBD");
 
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (character) => ({
